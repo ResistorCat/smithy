@@ -100,21 +100,8 @@ Se usan las recetas de smithy sin cambios. `script_para_cambios_mecanicos` activ
 
 ## Archivos de reglas
 
-AGENTS.md es la única fuente de reglas, escrita sin depender de un agente.
+AGENTS.md es la única fuente de reglas, escrita sin depender de un agente. Las reglas de código viven ahí, y el revisor las lee del AGENTS.md de cada repo.
 
 ## Pull requests
 
 Ninguna PR se mergea sin el QA manual del dev. Smithy nunca hace merge.
-
-## Reglas de código
-
-El revisor las aplica como criterios propios del proyecto, además de los fijos.
-
-- `types.ts`, `constants.ts` y `helpers.ts` van como archivos hermanos del módulo que los usa.
-- Cada componente vive en su carpeta, con un `index.tsx`.
-- Sin lógica dentro del `return` de un componente.
-- Los tests van en `tests/`, junto a `src/`, con sus fixtures como archivos hermanos.
-- Sin comentarios ni docstrings.
-- Las constantes van en MAYÚSCULAS.
-- Sin strings hardcodeados.
-- Sin código placeholder.
