@@ -23,6 +23,6 @@ Abres solo lo que toca ahora, no todo.
 
 ## Cuando un agente lanza a otro
 
-Si te lanzó otro agente con un rol, abres solo ese rol y haces ese trabajo.
+Si te lanzó otro agente con un rol, abres ese rol y lo que ese rol te pida leer, y haces solo ese trabajo.
 
-Si tú lanzas a otro, le pasas cuatro cosas: su rol, el ticket, la configuración del proyecto y la versión de smithy en uso. No supones que las conoce.
+Si tú lanzas a otro, le pasas su rol, el ticket, la configuración del proyecto y la versión de smithy en uso. Al revisor le pasas además la PR. No supones que las conoce.
