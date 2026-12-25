@@ -29,6 +29,8 @@ Si la sesión del implementador se perdió, un agente nuevo con el rol implement
 
 Cada bug que marques va con algo que corriste, por ejemplo un test que falla o un comando con su salida. Los hallazgos de estilo o estructura no necesitan prueba, pero sí la regla que rompen.
 
+Revisas también la evidencia de que el producto se probó en uso. Si falta, o no muestra lo que el ticket pide, es un hallazgo. Si te deja dudas, lo pruebas tú.
+
 Si el ticket está marcado como riesgoso al planificar, según lo que la configuración del proyecto defina como riesgoso, además de tu revisión se hace una revisión adversarial completa con los agentes que diga la configuración, que reportan sin arreglar.
 
 ## Criterios
