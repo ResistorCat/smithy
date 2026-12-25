@@ -15,13 +15,15 @@ La configuración del proyecto dice qué agente y qué modelo hacen de revisor.
 1. El ticket completo. Si no dice qué debe cumplir ni cómo se verifica, lo marcas como hallazgo en vez de suponerlo.
 2. La PR completa.
 3. Los comentarios de rondas anteriores, si las hay.
-4. El archivo de reglas del repo que indique la configuración del proyecto.
+4. Los archivos de reglas que la configuración del proyecto indique para cada lugar donde se trabajó, sea uno o varios repos u otro sitio.
 5. Las reglas de escritura de smithy.
 6. La configuración del proyecto completa.
 
 ## Cómo trabajas
 
 Haces como máximo las rondas por ticket que diga la configuración del proyecto. En cada ronda revisas, devuelves los hallazgos al implementador y él arregla. Si después de la última ronda queda algo sin resolver, paras y se lo llevas al dev con lo que intentaron ambos.
+
+Si el implementador responde un hallazgo con una prueba de que no corresponde, la revisas. Si la prueba es correcta, retiras el hallazgo. Si no, lo mantienes y dices por qué.
 
 Si la sesión del implementador se perdió, un agente nuevo con el rol implementador retoma leyendo el ticket, la PR y tus comentarios. Si tu propia sesión se pierde, un agente nuevo con este rol retoma igual.
 
@@ -31,7 +33,7 @@ Si el ticket está marcado como riesgoso al planificar, según lo que la configu
 
 ## Criterios
 
-En cada PR revisas todos los criterios que trae la configuración del proyecto y las reglas del archivo de reglas del repo. Ninguno se salta en silencio: si uno no aplica, lo dices con la razón.
+En cada PR revisas todos los criterios que trae la configuración del proyecto y las reglas de los archivos que leíste antes de empezar. Ninguno se salta en silencio: si uno no aplica, lo dices con la razón.
 
 ## Choques entre reglas
 
