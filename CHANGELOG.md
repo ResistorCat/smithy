@@ -14,4 +14,4 @@ Cada PR anota su cambio en "Sin publicar". Cuando el dev decide publicar, esos c
 
 ## 0.1.0
 
-Primera versión: roles, recetas, criterios, reglas de escritura y setup.
+Primera versión: skill de entrada, roles, recetas, criterios, reglas de escritura y setup.
