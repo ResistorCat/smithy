@@ -38,7 +38,7 @@ Un bug, o un trabajo que cabe en un solo ticket chico, va directo a ticket sin s
 3. Las pruebas: qué queda con test, qué comprueba el agente usando el producto y qué queda para el dev.
 4. Dónde se trabaja, de cuáles depende y qué comparte.
 5. Si es riesgoso, y por qué.
-6. El enlace a la spec.
+6. El enlace a la spec, si la hay.
 
 ## Cómo los aprueba el dev
 
