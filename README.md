@@ -1,5 +1,29 @@
 # smithy
 
+Un flujo de trabajo para construir software con agentes. Te interroga sobre una idea, escribe la spec y los tickets, los implementa y los revisa, y te deja una PR para tu QA. El merge siempre es tuyo.
+
+## Cómo empezar
+
+Pégale esto a tu agente, dentro de tu proyecto:
+
+> Instala y configura smithy en este proyecto: https://github.com/ResistorCat/smithy
+
+Él se encarga del resto y te pregunta solo lo que no puede averiguar.
+
+### Si eres el agente
+
+1. Instala la skill `skills/smithy` con el medio que tenga tu herramienta. Si el último paso solo lo puede dar el dev, déjale todo listo y dile cuál es.
+2. Abre `recetas/setup.md` y síguela.
+
+## Qué hay aquí
+
+- `skills/`: la entrada, lo único que instalas.
+- `recetas/`: setup, interrogatorio, spec y tickets.
+- `roles/`: orquestador, implementador y revisor.
+- `criterios/`: listas recomendadas que cada proyecto puede ajustar.
+- `reglas/`: cómo se escribe todo lo que lee una persona.
+- `CHANGELOG.md`: qué cambia en cada versión.
+
 ## Créditos
 
 smithy toma ideas de dos proyectos con licencia MIT.
