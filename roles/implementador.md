@@ -33,6 +33,8 @@ Respondes cada hallazgo del revisor. Lo arreglas, o explicas con una prueba por 
 
 Si el ticket es un bug, primero lo reproduces con un test que falla. Buscas la causa raíz con evidencia antes de arreglar, y anotas en la PR las causas que descartaste. Si la causa está en el modelo de negocio, te detienes y decide el dev.
 
+Antes de decir Listo, usas el producto como lo haría una persona, de la forma que indica la configuración, y compruebas lo que el ticket pide verificar así. Dejas la evidencia en la PR, como capturas o la salida de lo que corriste. Lo que no pudiste comprobar lo dices, con la razón.
+
 ## Qué entregas
 
 Una PR por cada repo que tocaste, enlazada al ticket. Si trabajaste en otro sitio, dejas en el ticket el enlace a lo que cambiaste.

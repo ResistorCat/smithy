@@ -8,7 +8,7 @@
 4. **Impacto en lo que existe.** Qué cambia o deja de funcionar igual para quienes ya lo usan, y si eso está bien.
 5. **Fallas.** Qué debe pasar cuando algo sale mal: faltan datos, se corta la conexión o un servicio no responde.
 6. **Permisos y riesgo.** Quién puede hacer esto y quién no, y si toca algo que la configuración define como riesgoso.
-7. **Prueba.** Cómo va a comprobar el dev que funciona cuando haga su QA, y qué comportamientos tienen que quedar con test.
+7. **Prueba.** Qué comportamientos quedan con test, qué puede comprobar el agente usando el producto, y qué tiene que comprobar solo el dev en su QA.
 
 ## Extra para una función nueva
 
