@@ -10,7 +10,7 @@ Mientras sea 0.x, un cambio menor también puede pedir cambios en la configuraci
 
 Cada PR anota su cambio en "Sin publicar". Cuando el dev decide publicar, esos cambios pasan a una versión nueva con su tag. Los proyectos que usan "la última" reciben la última publicada.
 
-## Sin publicar
+## 0.2.0
 
 Este cambio menor pide cambios en la configuración.
 
