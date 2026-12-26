@@ -23,6 +23,8 @@ Si hay que ordenar código existente para que el cambio sea fácil, eso va en un
 
 Cada ticket debe caber en una PR bajo el tope de tamaño que diga la configuración. Si crees que se va a pasar, lo partes en dos que se puedan probar por separado.
 
+Antes de mostrar el corte, lo revisas ticket por ticket. Si uno junta algo que los demás necesitan para poder probarse, como el diseño o los tests, lo repartes entre ellos.
+
 Cada ticket dice de cuáles depende y qué comparte con otros, como una tabla o un archivo. Con eso el orquestador sabe cuáles pueden ir en paralelo. Si no depende de nada, lo dice.
 
 Marcas como riesgoso el ticket que toca algo que la configuración define así, y dices qué lo hace riesgoso. Ese ticket lleva además la revisión adversarial.
