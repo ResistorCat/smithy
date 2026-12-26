@@ -12,7 +12,7 @@
 
 ## Extra para una función nueva
 
-1. **Uso paso a paso.** Qué hace la persona desde que empieza hasta que termina, y qué ve en cada paso.
+1. **Uso paso a paso.** Qué hace la persona desde que empieza hasta que termina, y qué ve en cada paso. Lo recorres desde cada persona afectada, no solo desde quien usa el producto: qué ve y qué cambia para ella.
 2. **Datos.** Qué información nueva se guarda, de dónde sale y quién la puede cambiar.
 
 ## Extra para un cambio de datos

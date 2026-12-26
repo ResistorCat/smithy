@@ -12,6 +12,23 @@ Cada PR anota su cambio en "Sin publicar". Cuando el dev decide publicar, esos c
 
 ## Sin publicar
 
+Este cambio menor pide cambios en la configuración.
+
+**Qué cambiar en la configuración**
+
+- Título 3, Tickets: agrega el estado "terminado", que es cuando el dev hizo el merge. "Listo" es cuando el revisor aprobó y falta el QA del dev. Agrega también dónde deja el revisor su revisión.
+- Título 8, Cómo se prueba el producto: agrega en qué dispositivo lo prueba el dev y en qué dirección lo abre.
+- Título 11, Prácticas y herramientas: es nuevo. Dice qué prácticas sigue el proyecto y con qué herramientas, o dónde están escritas.
+
+**Qué cambia en smithy**
+
+- Setup: el agente muestra lo que pide aprobar, espera un sí claro al texto final y comprueba que la configuración se guardó. Si el proyecto lanza agentes, prueba uno.
+- Interrogatorio y spec: el agente no cambia por su cuenta algo que el dev ya aprobó. Lo riesgoso lo pregunta en vez de suponerlo.
+- Tickets: el agente revisa el corte antes de mostrarlo, para que cada ticket se pueda probar solo.
+- Implementador: prueba en las mismas condiciones que el dev, o dice cuáles no pudo reproducir.
+- Orquestador: cada agente lee el ticket original, sin resumen. Encadena solo los tickets que el dev autorizó.
+- Revisor: deja cada ronda por escrito y responde todos los criterios. No hay hallazgos menores. La revisión adversarial tiene instrucciones propias.
+
 ## 0.1.0
 
 Primera versión: skill de entrada, roles, recetas, criterios, reglas de escritura y setup.

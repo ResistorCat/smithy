@@ -25,8 +25,12 @@ Si al escribir encuentras un hueco o dos decisiones que chocan, le preguntas al 
 
 Se la muestras al dev en la conversación, una sección a la vez, y corriges lo que pida antes de seguir. Ningún ticket se corta hasta que apruebe la spec completa.
 
+Una sección que el dev ya aprobó no la cambias por tu cuenta. Si crees que hay que cambiarla, le muestras el antes y el después, y preguntas.
+
 Si una decisión cambia después de aprobada, le muestras al dev solo lo que cambia y qué tickets afecta. La spec se actualiza cuando lo aprueba.
 
 ## Qué entregas
 
 Entregas la spec aprobada, guardada en el destino de conocimiento, con la fecha en que el dev la aprobó. Con eso se cortan los tickets sin volver a la conversación.
+
+Cuando el dev la aprueba, marcas el borrador como reemplazado y enlazas la spec.
