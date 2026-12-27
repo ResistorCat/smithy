@@ -27,6 +27,9 @@ Cada título va en este orden. Debajo, el dev lo escribe como quiera.
 9. **Alternativas de diseño.** Cuántas opciones se muestran cuando una decisión es costosa de cambiar, y con qué criterios se comparan. *Recomendación:* 2 opciones. Gana la que tenga un solo dueño por dato, una sola forma de hacer cada tarea, y exija saber menos a quien la usa.
 10. **Listas.** Los criterios del revisor, los temas del interrogatorio y las secciones de la spec. *Recomendación:* usar las de smithy tal como vienen. Aquí se escribe solo lo que este proyecto agrega, cambia o quita, con su razón.
 11. **Prácticas y herramientas.** Qué prácticas sigue el proyecto y con qué herramientas, como formatter, linter, tests o CI. Si ya están escritas en las reglas del repo, solo dices dónde. *Recomendación:* lo que el repo ya usa. Si es nuevo, propones opciones según el proyecto y elige el dev.
+12. **Priorización.** Con qué escala se ponen las notas de impacto y esfuerzo, qué significa cada nivel, desde cuál es alto y cómo se desempata. *Recomendación:* de 1 a 3. En un mismo cuadrante va primero la de más impacto, y si empatan, la de menos esfuerzo.
+   - Impacto, alto desde 2. 1: el objetivo se cumple igual sin esto. 2: mejora algo que la visión mide como éxito. 3: sin esto no se cumple el objetivo.
+   - Esfuerzo, alto desde 3. 1: cabe en un ticket. 2: son varios tickets y se sabe cómo hacerlos. 3: hay algo que no se sabe hacer, o depende de alguien de afuera.
 
 ## Cómo se mantiene
 

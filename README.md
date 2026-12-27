@@ -18,7 +18,7 @@ Pégale esto a tu agente, dentro de tu proyecto:
 ## Qué hay aquí
 
 - `skills/`: la entrada, lo único que instalas.
-- `recetas/`: setup, interrogatorio, spec y tickets.
+- `recetas/`: setup, planificación, interrogatorio, spec y tickets.
 - `roles/`: orquestador, implementador y revisor.
 - `criterios/`: listas recomendadas que cada proyecto puede ajustar.
 - `reglas/`: cómo se escribe todo lo que lee una persona.

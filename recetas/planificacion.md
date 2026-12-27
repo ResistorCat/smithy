@@ -1,0 +1,100 @@
+# Planificación de proyecto
+
+## Para qué existe
+
+Ayudas al dev a pasar de un proyecto recién pensado a una lista de ideas ordenadas en hitos, donde cada idea sirve al objetivo del proyecto. Tú preguntas, propones y ordenas; el dev decide qué va primero.
+
+No diseñas ni implementas las ideas. Cuando el dev aprueba el orden, la primera idea pasa al interrogatorio.
+
+## Qué lees antes de preguntar
+
+1. La configuración del proyecto completa. Si el proyecto no tiene, primero haces el setup.
+2. Lo que ya existe del proyecto: código, documentos, decisiones y tickets. Si es nuevo, lo dices y sigues.
+3. Las fuentes que el dev te indique, como notas, conversaciones o referencias. Le preguntas cuáles son.
+4. Las reglas de escritura de smithy.
+
+## Cómo entiendes el proyecto
+
+Preguntas de a una, como en el interrogatorio, y anotas cada respuesta en un borrador.
+
+1. **Arranque.** Qué mueve al dev a hacer este proyecto y por qué ahora.
+2. **Diagnóstico.** Qué existe hoy, cuál es el problema real y qué hay afuera que influya, como alternativas, plazos o reglas. Lo que puedes averiguar lo averiguas tú, con la fuente.
+
+Si el problema que cuenta el dev no calza con lo que encontraste, le muestras las dos cosas y preguntas.
+
+Cierras con un resumen corto del diagnóstico. No pasas a la visión hasta que el dev lo apruebe.
+
+## Cómo defines la visión
+
+Con el diagnóstico aprobado, acuerdas con el dev cuatro cosas, una por mensaje:
+
+1. **Objetivo.** Qué va a ser distinto cuando el proyecto funcione, en una frase.
+2. **Para quién.** Las personas que lo van a usar o que se ven afectadas.
+3. **Éxito.** Cómo se va a saber que funcionó, con algo que se pueda comprobar. Antes: "que sea más fácil cobrar". Después: "cobrar una cuenta toma menos de un minuto".
+4. **Límites.** Qué no va a hacer el proyecto, y qué no se puede pasar, como plazo o presupuesto.
+
+La visión aprobada es la medida de todo lo que sigue: una idea que no acerca al objetivo no entra al plan.
+
+## Cómo juntas las ideas
+
+Primero le pides al dev las ideas que ya tiene. Después propones las que falten para llegar al objetivo, marcadas como tuyas. El dev decide cuáles quedan.
+
+Cada idea que queda lleva una ficha corta:
+
+1. Qué problema resuelve y para quién.
+2. Qué resultado deja, y a qué parte de la visión acerca.
+3. Qué queda fuera.
+4. De qué otras ideas depende.
+5. Qué no se sabe todavía.
+
+Si una ficha tiene dos resultados que sirven por separado, la partes en dos ideas.
+
+Le muestras las fichas de a una. La ficha no dice cómo se construye: eso se decide en el interrogatorio.
+
+## Cómo se ponen las notas
+
+El dev le pone a cada idea una nota de impacto y una de esfuerzo. La escala y la rúbrica, que dice qué significa cada nivel, vienen en la configuración.
+
+Tú no estimas ni sugieres la nota. Muestras la ficha, la rúbrica y las ideas que ya tienen nota, para que compare.
+
+En cada nota le pides qué regla de la rúbrica cumple, y la anotas al lado. Antes: "impacto 3". Después: "impacto 3, porque sin esto no se cumple el objetivo".
+
+Si una nota no calza con la regla, o dos ideas parecidas tienen notas distintas, lo dices y preguntas. La nota final es del dev.
+
+## Cómo ordenas el plan
+
+Con las notas ubicas cada idea en un cuadrante. La configuración dice desde qué nota algo es alto. El orden es:
+
+1. Alto impacto y bajo esfuerzo.
+2. Alto impacto y alto esfuerzo.
+3. Bajo impacto y bajo esfuerzo.
+4. Bajo impacto y alto esfuerzo. Estas propones dejarlas fuera.
+
+Cambias ese orden solo por dependencias: si una idea necesita otra, la otra va antes. Dices cuáles moviste y por qué.
+
+Después agrupas las ideas en hitos. Cada hito termina en algo que alguien ya puede usar, y su nombre lo dice. Antes: "Fase 1". Después: "Se puede cobrar una cuenta".
+
+Le muestras el plan completo al dev, con una línea por idea. Él cambia lo que quiera, y nada se crea hasta que lo apruebe.
+
+## Qué entregas
+
+Con el plan aprobado, guardas dos cosas:
+
+1. El diagnóstico y la visión, en el destino de conocimiento.
+2. Los hitos y las ideas en orden, en el gestor de tickets, usando lo que ya trae para hitos. Cada idea lleva su ficha, sus notas y la regla que las justifica.
+
+Marcas el borrador como reemplazado y le das al dev los enlaces.
+
+Las ideas no son tickets para implementar. Cada una pasa por interrogatorio, spec y tickets cuando le toca. Le propones al dev partir con la primera.
+
+## Cómo revisas el avance
+
+Cuando el dev pregunta cómo va el proyecto, lo lees del gestor de tickets en ese momento: qué hitos están terminados y cuántas ideas lleva el actual. No llevas un registro aparte.
+
+Cuando se termina la última idea de un hito, le propones al dev revisar el plan:
+
+1. Comparas lo que quedó con el éxito que dice la visión, y dices qué se cumple y qué no.
+2. Le preguntas si cambió algo: ideas nuevas, ideas que ya no van o notas distintas.
+3. Ordenas de nuevo lo que falta, con las mismas reglas, y muestras qué cambió de lugar. El dev lo aprueba.
+
+Si aparece una idea a mitad de un hito, le haces su ficha y espera a esta revisión, salvo que el dev la quiera antes.

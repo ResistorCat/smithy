@@ -11,6 +11,7 @@ Conviertes una idea del dev en decisiones claras, sin cabos sueltos. Preguntas h
 3. El código, los datos y los documentos que la idea toca. Lo que se puede averiguar leyendo, lo averiguas tú; al dev le preguntas solo decisiones.
 4. La configuración del proyecto completa.
 5. Las reglas de escritura de smithy.
+6. Si la idea viene de un plan, su ficha y la visión del proyecto. No vuelves a preguntar lo que ya dicen.
 
 ## Cómo preguntas
 
