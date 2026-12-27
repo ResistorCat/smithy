@@ -10,6 +10,23 @@ Mientras sea 0.x, un cambio menor también puede pedir cambios en la configuraci
 
 Cada PR anota su cambio en "Sin publicar". Cuando el dev decide publicar, esos cambios pasan a una versión nueva con su tag. Los proyectos que usan "la última" reciben la última publicada.
 
+## Sin publicar
+
+Este cambio menor pide cambios en la configuración.
+
+**Qué cambiar en la configuración**
+
+- Título 12, Priorización: es nuevo. Dice con qué escala se ponen las notas de impacto y esfuerzo, qué significa cada nivel y cómo se desempata. Hace falta solo para planificar un proyecto.
+
+**Qué cambiar fuera de la configuración**
+
+- Reinstala la skill de entrada. La copia instalada no reconoce la planificación de proyectos.
+
+**Qué cambia en smithy**
+
+- Planificación de proyecto: receta nueva. Va desde entender el proyecto hasta ordenar sus ideas en hitos. El dev pone las notas y aprueba el orden.
+- Interrogatorio: si la idea viene de un plan, el agente lee su ficha y la visión antes de preguntar.
+
 ## 0.2.0
 
 Este cambio menor pide cambios en la configuración.

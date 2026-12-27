@@ -1,6 +1,6 @@
 ---
 name: smithy
-description: Flujo de trabajo para construir software con agentes, desde la idea hasta la PR. Úsala cuando el proyecto tiene configuración de smithy y el dev trae una idea, un bug o un ticket, pide una revisión o quiere retomar un trabajo, y también cuando nombra smithy. En cualquier otra conversación no interviene.
+description: Flujo de trabajo para construir software con agentes, desde la idea hasta la PR. Úsala cuando el proyecto tiene configuración de smithy y el dev quiere planificar un proyecto, trae una idea, un bug o un ticket, pide una revisión o quiere retomar un trabajo, y también cuando nombra smithy. En cualquier otra conversación no interviene.
 ---
 
 # Smithy
@@ -14,6 +14,7 @@ Si no puedes leer el repo, lo dices y te detienes. No sigues de memoria.
 ## Qué abres
 
 - No hay configuración, o hay que cambiarla: `recetas/setup.md`
+- Planificar un proyecto, ver cómo va o reordenarlo: `recetas/planificacion.md`
 - Una idea: `recetas/interrogatorio.md`, después `recetas/spec.md` y `recetas/tickets.md`
 - Un bug o algo chico: `recetas/tickets.md`
 - Tickets aprobados, o retomar un trabajo: `roles/orquestador.md`
