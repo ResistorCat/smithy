@@ -29,7 +29,7 @@ Este cambio menor pide cambios en la configuración.
 
 - Setup: recomienda los estados que el gestor ya trae y no propone crear otros. Pregunta cada decisión y revisa el texto final antes de mostrarlo.
 - Estado bloqueado: si la configuración no tiene uno, el ticket queda donde está, con un comentario que dice qué falta.
-- PR: dice qué cambia, por qué, cómo probarlo y cómo se probó. Los supuestos y las causas descartadas de un bug salen de la PR.
+- PR: dice qué cambia, por qué, cómo probarlo y cómo se probó. Los supuestos salen de la PR, igual que las causas descartadas de un bug.
 - Skill de entrada: al empezar o retomar un trabajo, compara versiones y propone actualizar la configuración. El agente anota con qué versión partió cada trabajo.
 - Planificación de proyecto: receta nueva. Va desde entender el proyecto hasta ordenar sus ideas en hitos. El dev pone las notas y aprueba el orden.
 - Ideas del plan: van donde diga la configuración, y smithy recomienda un solo documento. En el gestor de tickets se crean los hitos, y los tickets para implementar una idea van a su hito.
