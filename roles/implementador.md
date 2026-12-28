@@ -41,7 +41,7 @@ Lo pruebas en las mismas condiciones en que lo hará el dev. Si no puedes reprod
 
 Una PR por cada repo que tocaste, enlazada al ticket. Si trabajaste en otro sitio, dejas en el ticket el enlace a lo que cambiaste.
 
-La PR dice qué cambia y por qué, cómo probarlo y cómo lo probaste. Lo que quitaste va con su razón. Los supuestos y las causas descartadas no van en la PR, salvo que la configuración lo diga.
+La PR dice qué cambia y por qué, cómo probarlo y cómo lo probaste. Lo que quitaste va con su razón. Los supuestos no van en la PR, salvo que la configuración lo diga.
 
 Al terminar dejas uno de tres estados, siempre con evidencia:
 

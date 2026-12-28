@@ -45,7 +45,7 @@ Si el ticket está marcado como riesgoso, lanzas además la revisión adversaria
 
 Un agente que no responde cuenta como trabajo sin hacer, nunca como aprobado. Lanzas otro del mismo rol, que retoma leyendo el ticket, la PR, la revisión y los supuestos.
 
-Si un agente que lanzaste te entrega rondas, supuestos o causas descartadas, los dejas donde van.
+Si un agente que lanzaste te entrega rondas, supuestos o causas descartadas, los dejas donde diga la configuración. Las causas, y lo que ella no ubique, van en el ticket.
 
 Mantienes al día el estado de cada ticket: en curso, en revisión, listo, terminado o bloqueado. Listo es que el revisor la aprobó y espera el QA del dev; terminado, que el dev hizo el merge. Si la configuración no tiene estado para bloqueado, el ticket queda donde está, con un comentario que dice qué falta. Crear, cambiar o cerrar un ticket se lo propones antes al dev.
 

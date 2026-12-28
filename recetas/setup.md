@@ -10,7 +10,7 @@ Primero miras lo que puedas averiguar solo: los repos, sus reglas, las herramien
 
 Si le pides aprobar algo que ya existe, como una lista o un archivo, se lo muestras resumido en el mismo mensaje. No le pides un sí a algo que no ha visto.
 
-El dev puede saltarse una pregunta: queda tu recomendación, marcada como "sin confirmar". Lo obligatorio no se salta, porque solo el dev lo sabe: dónde se trabaja, dónde van los tickets y dónde vive el conocimiento.
+El dev puede saltarse una pregunta: queda tu recomendación, marcada como "sin confirmar". Si salta varias de una vez, antes del texto final le muestras en un mensaje las recomendaciones que aún no vio. Lo obligatorio no se salta, porque solo el dev lo sabe: dónde se trabaja, dónde van los tickets y dónde vive el conocimiento.
 
 ## Qué define la configuración
 
@@ -20,7 +20,7 @@ Cada título va en este orden. Debajo, el dev lo escribe como quiera.
 2. **Dónde se trabaja.** Cada repo u otro sitio del proyecto, para qué sirve, y qué archivos de reglas hay que leer en cada uno. *Obligatorio.* Si un sitio no tiene reglas escritas, lo dice.
 3. **Tickets.** Qué gestor de tickets se usa, en qué lugar de él van los de este proyecto, y con qué nombres marca cada estado: aprobado, en curso, en revisión, listo, terminado y bloqueado. Listo es que el revisor la aprobó y espera el QA del dev; terminado, que el dev hizo el merge. *Obligatorio.*
    - *Recomendación:* los estados que el gestor ya trae, sin proponer crear nuevos. En Linear: aprobado es Todo; en curso y en revisión, In Progress; listo, In Review; terminado, Done. En otro gestor, sus equivalentes. Bloqueado usa el estado del gestor si trae uno; si no, queda sin estado.
-   - Aparte preguntas dónde quedan las rondas de revisión y los supuestos del implementador. *Recomendación:* el ticket. Si el dev elige un lugar público, le avisas que cualquiera podrá verlos y que salen con su cuenta.
+   - Preguntas dónde quedan las rondas de revisión. En otro mensaje preguntas dónde quedan los supuestos del implementador. *Recomendación* en los dos: el ticket. Si el dev elige un lugar público, le avisas que cualquiera podrá verlos y que salen con su cuenta.
 4. **Conocimiento.** Dónde vive lo que no es código: el glosario, las decisiones (ADR), las specs, los borradores del interrogatorio, las preguntas clave que salen al revisar y las ideas del plan de un proyecto. *Obligatorio*, salvo el lugar de las ideas, que hace falta solo para planificar un proyecto. Si las ideas van como tickets, también en qué estado quedan, que nunca es el de aprobado. *Recomendación:* todo en un solo lugar, y las ideas del plan juntas en un solo documento.
 5. **Agentes.** Qué agente y qué modelo hace de orquestador, de implementador, de revisor y de revisión adversarial, y cómo se lanza cada uno. Antes de recomendar, averiguas qué agentes y modelos tiene disponibles el dev. Si no puedes verlos, se los pides. Recomiendas una combinación concreta con esos. *Recomendación:* el revisor con otro modelo que el implementador, y si se puede, de otro proveedor. Así no comparten los mismos puntos ciegos.
 6. **Límites.** Cuántas líneas puede cambiar una PR, qué archivos no se cuentan, y cuántas rondas de revisión hay antes de llevarle el problema al dev. *Recomendación:* 100 líneas, sin contar tests ni archivos generados, y 3 rondas.

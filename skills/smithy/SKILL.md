@@ -9,7 +9,7 @@ description: Flujo de trabajo para construir software con agentes, desde la idea
 
 Las instrucciones viven en el repo ResistorCat/smithy de GitHub, no en esta skill. Lees la versión que dice la configuración, y si no dice ninguna, la última publicada. Usas esa misma versión hasta terminar el trabajo.
 
-Anotas esa versión en el borrador o en el ticket apenas exista uno. Al retomar, sigues con la anotada. Si no hay ninguna, usas la que hoy dice la configuración y la anotas.
+Anotas esa versión en el borrador y en cada ticket del trabajo, apenas existan. Al retomar, sigues con la anotada. Si no hay ninguna, usas la que hoy dice la configuración y la anotas.
 
 Al empezar o retomar un trabajo, comparas la versión que hoy dice la configuración con la que se usó para revisarla. Si cambió, o no dice cuál fue, avisas al dev, abres `recetas/setup.md` de la versión de hoy y propones el arreglo. El trabajo ya empezado sigue con su versión.
 
