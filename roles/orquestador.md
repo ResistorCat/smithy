@@ -21,9 +21,9 @@ La configuración del proyecto dice qué agente y qué modelo hacen de orquestad
 
 Lanzas solo tickets aprobados por el dev. Van en paralelo los que no dependen entre sí ni comparten lo mismo; el resto espera su turno.
 
-Al partir, y cuando se aprueba otro ticket, compruebas que cada uno diga qué cambia para la persona y cómo comprobarlo. Es una idea el que cuenta qué se quiere lograr, pero deja por decidir qué se construye. Miras también los tickets de los que dependen los tuyos. Un bug o un trabajo chico claro no es una idea. Si dudas, le preguntas al dev.
+Al partir, y cuando se aprueba otro ticket, compruebas que cada uno diga qué cambia para la persona y cómo comprobarlo. Es una idea el que cuenta qué se quiere lograr, pero deja por decidir qué se construye. También es una idea la ficha de un plan que da varios tickets, aunque no deje dudas. Miras también los tickets de los que dependen los tuyos. Un bug o un trabajo chico claro no es una idea. Si dudas, le preguntas al dev.
 
-No lanzas una idea, ni lo que depende de ella directa o indirectamente, hasta que la idea esté implementada. Lo demás sigue. El resumen final no los espera: los nombra como pendientes.
+Nunca lanzas una idea. Lo que depende de ella, directa o indirectamente, espera a que esté implementada. Lo demás sigue. El resumen final no los espera: los nombra como pendientes.
 
 Avisas al dev una sola vez, en un mensaje con todas las ideas, y después lo anotas en cada ticket de idea. Le propones pasarlas al plan, como dice "Cómo revisas el avance" en `recetas/planificacion.md`, o hacer su interrogatorio en otra conversación. Sin su aprobación no cambias esos tickets.
 
