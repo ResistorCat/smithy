@@ -1,6 +1,6 @@
 # Reglas de escritura de smithy
 
-Aplican a todo texto que lee una persona: spec, tickets, PRs, comentarios, docs.
+Aplican a todo texto que lee una persona: spec, tickets, PRs, commits, comentarios, docs.
 
 1. **Lo importante primero.** La primera oración dice el resultado o lo que necesita el lector; el detalle va después.
 2. **Sin relleno.** Cortas lo que no agrega: "con el fin de" → "para"; "es importante notar que X" → "X".
@@ -17,3 +17,4 @@ Aplican a todo texto que lee una persona: spec, tickets, PRs, comentarios, docs.
 13. **Sin muletillas de IA.** "No solo X, sino también Y" → "X e Y"; "…, asegurando la calidad" → se corta si no agrega un hecho; no forzar listas de tres.
 14. **Oraciones completas.** "Config → revisor OK" → "La configuración se pasó al revisor y funciona". Sin flechas ni abreviaturas en el texto.
 15. **Directo.** Sin halagos ni cortesías al inicio o al final: "¡Buena pregunta! El error está en X" → "El error está en X".
+16. **Sin rastros de smithy.** Los tickets, documentos, commits y PRs de un proyecto no mencionan smithy ni su versión. La configuración sí lo nombra.
