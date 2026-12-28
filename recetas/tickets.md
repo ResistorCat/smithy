@@ -42,7 +42,7 @@ Un bug, o un trabajo que cabe en un solo ticket chico, va directo a ticket sin s
 4. Dónde se trabaja, de cuáles depende y qué comparte.
 5. Si es riesgoso, y por qué.
 6. El enlace a la spec, si la hay.
-7. De qué idea viene, si sale de un plan.
+7. Si sale de un plan, de qué idea viene y cuántos tickets tiene el corte de esa idea.
 
 ## Cómo los aprueba el dev
 
