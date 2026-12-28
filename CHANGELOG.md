@@ -17,8 +17,8 @@ Este cambio menor pide cambios en la configuración.
 **Qué cambiar en la configuración**
 
 - Título 1, Versión de smithy: si la versión con que se revisó es "main", "la última" o una fecha, cámbiala por un commit o un tag.
-- Título 3, Tickets: si tu gestor no tiene un estado propio para aprobado, agrega que vale solo lo que apruebes en la conversación y que un comentario no aprueba. Si otros estados coinciden, agrega que un comentario en el ticket dice en cuál va.
-- Título 3, Tickets: agrega dónde quedan los supuestos del implementador. Ahí van también las causas descartadas de un bug. Smithy recomienda el ticket. Si es un lugar público, también si es el ticket, cualquiera podrá verlos y salen con tu cuenta. Los estados y el lugar de las rondas de revisión que ya elegiste no cambian.
+- Título 3, Tickets: si tu configuración no tiene un estado propio para aprobado, agrega que vale solo lo que apruebes en la conversación y que un comentario no aprueba. Si otros estados coinciden, agrega que un comentario en el ticket dice en cuál va.
+- Título 3, Tickets: agrega dónde quedan los supuestos del implementador y escribe que ahí van también las causas descartadas de un bug. Smithy recomienda el ticket. Si es un lugar público, también si es el ticket, cualquiera podrá verlos y salen con tu cuenta. Los estados y el lugar de las rondas de revisión que ya elegiste no cambian.
 - Título 4, Conocimiento: ahora dice también dónde viven las ideas del plan de un proyecto. No cambies nada si tu configuración manda todo el conocimiento a un solo lugar: las ideas van ahí, en un solo documento. Si reparte el conocimiento en varios lugares o carpetas, agrega en cuál van las ideas. Si van como tickets, di en qué estado quedan, que nunca es el de aprobado. Hace falta solo para planificar un proyecto.
 - Título 12, Priorización: es nuevo. Dice con qué escala se ponen las notas de impacto y esfuerzo, qué significa cada nivel y cómo se desempata. Hace falta solo para planificar un proyecto.
 
