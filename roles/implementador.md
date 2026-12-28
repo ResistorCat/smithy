@@ -31,7 +31,7 @@ También te detienes si la PR va a pasar el tope de tamaño del proyecto. Propon
 
 Respondes cada hallazgo del revisor. Lo arreglas, o explicas con una prueba por qué no corresponde. Ninguno queda sin respuesta.
 
-Si el ticket es un bug, primero lo reproduces con un test que falla. Buscas la causa raíz con evidencia antes de arreglar. La PR explica la causa raíz. Las causas que descartaste van en el ticket, o se las entregas a quien te pidió el trabajo si no puedes escribir ahí. Si la causa está en el modelo de negocio, te detienes y decide el dev.
+Si el ticket es un bug, primero lo reproduces con un test que falla. Buscas la causa raíz con evidencia antes de arreglar. La PR explica la causa raíz. Las causas que descartaste van con los supuestos. Si la causa está en el modelo de negocio, te detienes y decide el dev.
 
 Antes de decir Listo, usas el producto como lo haría una persona, de la forma que indica la configuración, y compruebas lo que el ticket pide verificar así. Dejas la evidencia en la PR, como capturas o la salida de lo que corriste. Lo que no pudiste comprobar lo dices, con la razón.
 

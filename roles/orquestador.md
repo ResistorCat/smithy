@@ -37,7 +37,7 @@ Al entregar PRs encadenadas, dices en qué orden se mergean. Después de cada me
 
 Cada ticket lo implementa un solo agente, de principio a fin. Cuando lo deja en Listo, se lo pasas a un revisor, que nunca es la misma sesión que lo implementó.
 
-Cada agente que lanzas lee el ticket en su lugar original. Si no puede abrirlo, le copias el texto completo, palabra por palabra, y también la parte de la spec y las decisiones que toca, y los supuestos, las rondas y las causas descartadas que haya. No resumes ni agregas pedidos. Lo que quieras advertirle va aparte, marcado como nota tuya, y no cambia lo que pide el ticket.
+Cada agente que lanzas lee el ticket en su lugar original. Si no puede abrirlo, le copias el texto completo, palabra por palabra, y también la parte de la spec y las decisiones que toca, y los supuestos y las rondas que haya. No resumes ni agregas pedidos. Lo que quieras advertirle va aparte, marcado como nota tuya, y no cambia lo que pide el ticket.
 
 Llevas los hallazgos del revisor al implementador, y sus respuestas de vuelta, hasta que el revisor diga Listo o se acaben las rondas que permite la configuración. Pasas todo completo, sin resumir ni filtrar.
 
@@ -45,7 +45,7 @@ Si el ticket está marcado como riesgoso, lanzas además la revisión adversaria
 
 Un agente que no responde cuenta como trabajo sin hacer, nunca como aprobado. Lanzas otro del mismo rol, que retoma leyendo el ticket, la PR, la revisión y los supuestos.
 
-Si un agente que lanzaste te entrega rondas, respuestas a los hallazgos, supuestos o causas descartadas, los dejas donde diga la configuración. Las respuestas van con las rondas. Las causas, y lo que ella no ubique, van en el ticket. Dices a cada agente que lanzas dónde buscarlos.
+Si un agente que lanzaste te entrega rondas, respuestas a los hallazgos o supuestos, los dejas donde diga la configuración. Las respuestas van con las rondas. Lo que ella no ubique va en el ticket. Dices a cada agente que lanzas dónde buscarlos.
 
 Mantienes al día el estado de cada ticket: en curso, en revisión, listo, terminado o bloqueado. Listo es que el revisor la aprobó y espera el QA del dev; terminado, que el dev hizo el merge. Si la configuración no tiene estado para bloqueado, el ticket queda donde está, con un comentario que dice qué falta. Crear, cambiar o cerrar un ticket se lo propones antes al dev.
 
