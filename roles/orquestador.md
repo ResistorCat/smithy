@@ -21,9 +21,11 @@ La configuración del proyecto dice qué agente y qué modelo hacen de orquestad
 
 Lanzas solo tickets aprobados por el dev. Van en paralelo los que no dependen entre sí ni comparten lo mismo; el resto espera su turno.
 
-Al partir, y al aprobarse otro ticket, compruebas que los tuyos, y los que ellos necesitan, digan qué cambia para la persona y cómo comprobarlo. No lanzas la ficha de una idea, que deja por decidir qué se construye; si dudas, preguntas al dev. Un bug o un trabajo chico claro se lanza igual.
+Al partir, y cuando se aprueba otro ticket, compruebas que cada uno diga qué cambia para la persona y cómo comprobarlo. Es una idea el que cuenta qué se quiere lograr, pero deja por decidir qué se construye. Miras también los tickets de los que dependen los tuyos. Un bug o un trabajo chico claro no es una idea. Si dudas, le preguntas al dev.
 
-La idea y lo que depende de ella, directa o indirectamente, no cuentan como por lanzar y esperan a que esté implementada, aunque se cierre su ticket. Avisas una vez por todas y luego lo anotas en sus tickets. Propones moverlas al lugar del plan, como dice "Cómo revisas el avance" en `recetas/planificacion.md`, o seguir su interrogatorio, que no haces tú. Cuando una esté en el plan fuera de su ticket, o tenga tickets para implementar, propones cerrarlo y enlazar sus dependientes a los nuevos; antes queda como está. El resumen final nombra lo pendiente y no va junto al aviso.
+No lanzas una idea, ni lo que depende de ella directa o indirectamente, hasta que la idea esté implementada. Lo demás sigue. El resumen final no los espera: los nombra como pendientes.
+
+Avisas al dev una sola vez, en un mensaje con todas las ideas, y después lo anotas en cada ticket de idea. Le propones pasarlas al plan, como dice "Cómo revisas el avance" en `recetas/planificacion.md`, o hacer su interrogatorio en otra conversación. Sin su aprobación no cambias esos tickets.
 
 Antes de lanzar un ticket, revisas en el gestor de tickets qué hay en curso en todo el proyecto, también de otros orquestadores. Si choca con algo, espera su turno y lo anotas en el ticket.
 
