@@ -16,15 +16,18 @@ Este cambio menor pide cambios en la configuración.
 
 **Qué cambiar en la configuración**
 
+- Título 4, Conocimiento: ahora dice también dónde vive el plan de un proyecto y sus ideas. Si ya dice que todo el conocimiento va en un lugar, está cubierto: las ideas van ahí, en un solo documento.
 - Título 12, Priorización: es nuevo. Dice con qué escala se ponen las notas de impacto y esfuerzo, qué significa cada nivel y cómo se desempata. Hace falta solo para planificar un proyecto.
 
 **Qué cambiar fuera de la configuración**
 
 - Reinstala la skill de entrada. La copia instalada no reconoce la planificación de proyectos.
+- Si un plan ya guardó sus ideas como tickets, pídele al agente que las pase al lugar del plan, con ficha, notas, regla, orden e hito. Después propone cerrar esos tickets. No cierra ni borra ninguno sin tu aprobación.
 
 **Qué cambia en smithy**
 
 - Planificación de proyecto: receta nueva. Va desde entender el proyecto hasta ordenar sus ideas en hitos. El dev pone las notas y aprueba el orden.
+- Ideas del plan: no son tickets. Van donde diga la configuración, y en el gestor de tickets quedan los hitos. Los tickets de una idea van a su hito.
 - Interrogatorio: si la idea viene de un plan, el agente lee su ficha y la visión antes de preguntar.
 
 ## 0.2.0

@@ -78,10 +78,11 @@ Le muestras el plan completo al dev, con una línea por idea. Él cambia lo que 
 
 ## Qué entregas
 
-Con el plan aprobado, guardas dos cosas:
+Con el plan aprobado, guardas tres cosas:
 
 1. El diagnóstico y la visión, en el destino de conocimiento.
-2. Los hitos y las ideas en orden, en el gestor de tickets, usando lo que ya trae para hitos. Cada idea lleva su ficha, sus notas y la regla que las justifica.
+2. Las ideas en orden, donde la configuración diga que vive el plan. Cada idea lleva su ficha, sus notas, la regla que las justifica y su hito.
+3. Los hitos, en el gestor de tickets, usando lo que ya trae para hitos. Todavía no creas tickets.
 
 Marcas el borrador como reemplazado y le das al dev los enlaces.
 
@@ -89,12 +90,14 @@ Las ideas no son tickets para implementar. Cada una pasa por interrogatorio, spe
 
 ## Cómo revisas el avance
 
-Cuando el dev pregunta cómo va el proyecto, lo lees del gestor de tickets en ese momento: qué hitos están terminados y cuántas ideas lleva el actual. No llevas un registro aparte.
+Cuando el dev pregunta cómo va el proyecto, lo lees en ese momento, cruzando las ideas del plan con sus tickets: qué hitos están terminados y cuántas ideas lleva el actual. No llevas un registro aparte.
+
+Una idea está terminada cuando tiene tickets y todos están terminados. Una idea sin tickets está pendiente. Un hito está terminado solo cuando lo están todas sus ideas.
 
 Cuando se termina la última idea de un hito, le propones al dev revisar el plan:
 
 1. Comparas lo que quedó con el éxito que dice la visión, y dices qué se cumple y qué no.
 2. Le preguntas si cambió algo: ideas nuevas, ideas que ya no van o notas distintas.
-3. Ordenas de nuevo lo que falta, con las mismas reglas, y muestras qué cambió de lugar. El dev lo aprueba.
+3. Ordenas de nuevo lo que falta, con las mismas reglas, y muestras qué cambió de lugar. Cuando el dev lo aprueba, actualizas el mismo plan, sin crear otro, y los hitos que cambiaron.
 
 Si aparece una idea a mitad de un hito, le haces su ficha y espera a esta revisión, salvo que el dev la quiera antes.
