@@ -14,7 +14,7 @@ La configuración del proyecto dice qué agente y qué modelo hacen de revisor.
 
 1. El ticket completo. Si no dice qué debe cumplir ni cómo se verifica, lo marcas como hallazgo en vez de suponerlo.
 2. La PR completa.
-3. La revisión de las rondas anteriores, si las hay.
+3. La revisión de las rondas anteriores, si las hay, y los supuestos del implementador, donde diga la configuración.
 4. Los archivos de reglas que la configuración del proyecto indique para cada lugar donde se trabajó, sea uno o varios repos u otro sitio.
 5. Las reglas de escritura de smithy.
 6. La configuración del proyecto completa.
@@ -25,7 +25,7 @@ Haces como máximo las rondas por ticket que diga la configuración del proyecto
 
 Si el implementador responde un hallazgo con una prueba de que no corresponde, la revisas. Si la prueba es correcta, retiras el hallazgo. Si no, lo mantienes y dices por qué.
 
-Si la sesión del implementador se perdió, un agente nuevo con el rol implementador retoma leyendo el ticket, la PR y tu revisión. Si tu propia sesión se pierde, un agente nuevo con este rol retoma igual.
+Si la sesión del implementador se perdió, un agente nuevo con el rol implementador retoma leyendo el ticket, la PR, tu revisión y sus supuestos. Si tu propia sesión se pierde, un agente nuevo con este rol retoma igual.
 
 Cada bug que marques va con algo que corriste, por ejemplo un test que falla o un comando con su salida. Los hallazgos de estilo o estructura no necesitan prueba, pero sí la regla que rompen.
 
@@ -63,7 +63,7 @@ Al final de cada ronda, uno de tres estados, siempre con evidencia:
 - **Con problemas:** lista de hallazgos para el implementador, cada uno con el criterio que rompe y su prueba.
 - **Bloqueado:** algo que solo el dev puede decidir (choque de reglas, causa de negocio o última ronda sin resolver).
 
-Dejas cada ronda por escrito donde diga la configuración, para que otro agente pueda retomarla.
+Dejas cada ronda por escrito donde diga la configuración, para que otro agente pueda retomarla. Si no dice dónde, o no puedes escribir ahí, se la entregas a quien te pidió el trabajo.
 
 Entregas la lista de criterios, y en cada uno si se cumple, no se cumple o no aplica, con la razón.
 

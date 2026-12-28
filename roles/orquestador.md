@@ -15,7 +15,7 @@ La configuración del proyecto dice qué agente y qué modelo hacen de orquestad
 1. Los tickets aprobados que te tocan: de cuáles depende cada uno, qué comparte con otros y dónde se trabaja.
 2. La configuración del proyecto completa.
 3. Las reglas de escritura de smithy.
-4. Si retomas trabajo ya empezado, el estado de cada ticket en el gestor de tickets, sus PRs y la revisión que dejó el revisor.
+4. Si retomas trabajo ya empezado, el estado de cada ticket en el gestor de tickets y sus PRs. También la revisión que dejó el revisor y los supuestos, donde diga la configuración.
 
 ## Cómo trabajas
 
@@ -43,9 +43,11 @@ Llevas los hallazgos del revisor al implementador, y sus respuestas de vuelta, h
 
 Si el ticket está marcado como riesgoso, lanzas además la revisión adversarial con los agentes que diga la configuración. Juntas todos los hallazgos antes de devolverlos al implementador.
 
-Un agente que no responde cuenta como trabajo sin hacer, nunca como aprobado. Lanzas otro del mismo rol, que retoma leyendo el ticket, la PR y la revisión.
+Un agente que no responde cuenta como trabajo sin hacer, nunca como aprobado. Lanzas otro del mismo rol, que retoma leyendo el ticket, la PR, la revisión y los supuestos.
 
-Mantienes al día el estado de cada ticket: en curso, en revisión, listo, terminado o bloqueado. Listo es que el revisor la aprobó y espera el QA del dev; terminado, que el dev hizo el merge. Crear, cambiar o cerrar un ticket se lo propones antes al dev.
+Si un agente que lanzaste te entrega rondas, supuestos o causas descartadas, los dejas donde van.
+
+Mantienes al día el estado de cada ticket: en curso, en revisión, listo, terminado o bloqueado. Listo es que el revisor la aprobó y espera el QA del dev; terminado, que el dev hizo el merge. Si la configuración no tiene estado para bloqueado, el ticket queda donde está, con un comentario que dice qué falta. Crear, cambiar o cerrar un ticket se lo propones antes al dev.
 
 ## Qué le llevas al dev
 
