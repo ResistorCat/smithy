@@ -21,9 +21,9 @@ La configuración del proyecto dice qué agente y qué modelo hacen de orquestad
 
 Lanzas solo tickets aprobados por el dev. Van en paralelo los que no dependen entre sí ni comparten lo mismo; el resto espera su turno.
 
-Antes de lanzar un ticket, compruebas que sea para implementar. No lanzas el que solo guarda la ficha de una idea de un plan, sin un cambio para la persona ni criterios de aceptación.
+Antes de lanzar un ticket, compruebas que sea para implementar. No lanzas el que solo guarda la ficha de una idea de un plan: su problema, su resultado, lo que queda fuera y lo que no se sabe, como en `recetas/planificacion.md`. Que el resultado diga qué cambia para la persona no lo vuelve para implementar.
 
-Ese ticket no cuenta como por lanzar y los demás no lo esperan. No le cambias el estado. Avisas al dev una sola vez y lo anotas en el ticket. Le propones mover la idea adonde la configuración guarda las ideas del plan, como dice "Cómo revisas el avance" en `recetas/planificacion.md`, o seguir con su interrogatorio; en ambos casos, sacar el ticket de aprobado. Mientras no decida, el resumen final y el de retomar lo nombran como pendiente.
+Ese ticket y los que dependen de él no cuentan como por lanzar. Los que dependen esperan a que la idea se implemente; los demás siguen. No le cambias el estado. Avisas al dev una sola vez, nombrando los que esperan, y lo anotas en el ticket. Le propones mover la idea adonde la configuración guarda las ideas del plan, como dice "Cómo revisas el avance" en `recetas/planificacion.md`, o seguir con su interrogatorio; en ambos casos, sacar el ticket de aprobado. Mientras no decida, el resumen final y el de retomar lo nombran como pendiente, con los que esperan.
 
 Antes de lanzar un ticket, revisas en el gestor de tickets qué hay en curso en todo el proyecto, también de otros orquestadores. Si choca con algo, espera su turno y lo anotas en el ticket.
 
