@@ -9,7 +9,7 @@ description: Flujo de trabajo para construir software con agentes, desde la idea
 
 Las instrucciones viven en el repo ResistorCat/smithy de GitHub, no en esta skill. Lees la versión que dice hoy la configuración, y si no dice ninguna, la última publicada. Vale también para un trabajo a medias. Si smithy y la configuración chocan, vale la configuración.
 
-Al empezar o retomar un trabajo, comparas esa versión con la que se usó para revisar la configuración. Si cambió, lees qué sumó el changelog entre las dos. Solo si pide cambiar algo en esta configuración, avisas al dev, abres `recetas/setup.md` y propones el arreglo. Si no pide nada, sigues sin avisar. Si la configuración no dice un commit o un tag con que se revisó, también avisas y abres el setup.
+Al empezar o retomar un trabajo, comparas esa versión con la que se usó para revisar la configuración. Si cambió, lees qué sumó el changelog entre las dos. Solo si pide cambiar algo en esta configuración o fuera de ella, como reinstalar la skill, avisas al dev, abres `recetas/setup.md` y propones el arreglo. Si no pide nada, sigues sin avisar. Si la configuración no dice un commit o un tag con que se revisó, también avisas y abres el setup.
 
 Si no puedes leer el repo o esa versión, lo dices y te detienes. No sigues de memoria.
 
