@@ -16,18 +16,18 @@ Este cambio menor pide cambios en la configuración.
 
 **Qué cambiar en la configuración**
 
-- Título 4, Conocimiento: ahora dice también dónde vive el plan de un proyecto y sus ideas. Si ya dice que todo el conocimiento va en un lugar, está cubierto: las ideas van ahí, en un solo documento.
+- Título 4, Conocimiento: ahora dice también dónde viven las ideas del plan de un proyecto. No cambies nada si tu configuración manda todo el conocimiento a un solo lugar: las ideas van ahí, en un solo documento. Si reparte el conocimiento en varios lugares o carpetas, agrega en cuál van las ideas. Hace falta solo para planificar un proyecto.
 - Título 12, Priorización: es nuevo. Dice con qué escala se ponen las notas de impacto y esfuerzo, qué significa cada nivel y cómo se desempata. Hace falta solo para planificar un proyecto.
 
 **Qué cambiar fuera de la configuración**
 
 - Reinstala la skill de entrada. La copia instalada no reconoce la planificación de proyectos.
-- Si un plan ya guardó sus ideas como tickets, pídele al agente que las pase al lugar del plan, con ficha, notas, regla, orden e hito. Después propone cerrar esos tickets. No cierra ni borra ninguno sin tu aprobación.
+- Si un plan ya guardó sus ideas como tickets y la configuración las ubica en otro lugar, el agente propone moverlas al actualizar la configuración. Copia la ficha, las notas, la regla, el orden y el hito que encuentre, no inventa lo que falta y dice qué falta. No cierra ni borra ningún ticket sin tu aprobación.
 
 **Qué cambia en smithy**
 
 - Planificación de proyecto: receta nueva. Va desde entender el proyecto hasta ordenar sus ideas en hitos. El dev pone las notas y aprueba el orden.
-- Ideas del plan: no son tickets. Van donde diga la configuración, y en el gestor de tickets quedan los hitos. Los tickets de una idea van a su hito.
+- Ideas del plan: van donde diga la configuración, y smithy recomienda un solo documento. En el gestor de tickets se crean los hitos, y los tickets para implementar una idea van a su hito.
 - Interrogatorio: si la idea viene de un plan, el agente lee su ficha y la visión antes de preguntar.
 
 ## 0.2.0

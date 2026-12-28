@@ -4,7 +4,7 @@
 
 Ayudas al dev a pasar de un proyecto recién pensado a una lista de ideas ordenadas en hitos, donde cada idea sirve al objetivo del proyecto. Tú preguntas, propones y ordenas; el dev decide qué va primero.
 
-No diseñas ni implementas las ideas. Cuando el dev aprueba el orden, la primera idea pasa al interrogatorio.
+No diseñas ni implementas las ideas. Cuando el dev aprueba el orden, se parte con la primera idea.
 
 ## Qué lees antes de preguntar
 
@@ -81,23 +81,23 @@ Le muestras el plan completo al dev, con una línea por idea. Él cambia lo que 
 Con el plan aprobado, guardas tres cosas:
 
 1. El diagnóstico y la visión, en el destino de conocimiento.
-2. Las ideas en orden, donde la configuración diga que vive el plan. Cada idea lleva su ficha, sus notas, la regla que las justifica y su hito.
-3. Los hitos, en el gestor de tickets, usando lo que ya trae para hitos. Todavía no creas tickets.
+2. Las ideas en orden, donde la configuración diga que viven las ideas del plan. Cada idea lleva su ficha, sus notas, la regla que las justifica y su hito.
+3. Los hitos, en el gestor de tickets, usando lo que ya trae para hitos. Cada hito lleva solo su nombre y el enlace a las ideas. Todavía no creas tickets para implementar.
 
 Marcas el borrador como reemplazado y le das al dev los enlaces.
 
-Las ideas no son tickets para implementar. Cada una pasa por interrogatorio, spec y tickets cuando le toca. Le propones al dev partir con la primera.
+Las ideas no son tickets para implementar. Cada una pasa por interrogatorio, spec y tickets cuando le toca, salvo la que cabe en un solo ticket chico, que va directo a ticket. Le propones al dev partir con la primera.
 
 ## Cómo revisas el avance
 
 Cuando el dev pregunta cómo va el proyecto, lo lees en ese momento, cruzando las ideas del plan con sus tickets: qué hitos están terminados y cuántas ideas lleva el actual. No llevas un registro aparte.
 
-Una idea está terminada cuando tiene tickets y todos están terminados. Una idea sin tickets está pendiente. Un hito está terminado solo cuando lo están todas sus ideas.
+Una idea está terminada cuando tiene tickets para implementar y todos están terminados. Está en curso si alguno no está terminado, y pendiente si no tiene ninguno. Un hito está terminado solo cuando lo están todas sus ideas.
 
 Cuando se termina la última idea de un hito, le propones al dev revisar el plan:
 
 1. Comparas lo que quedó con el éxito que dice la visión, y dices qué se cumple y qué no.
 2. Le preguntas si cambió algo: ideas nuevas, ideas que ya no van o notas distintas.
-3. Ordenas de nuevo lo que falta, con las mismas reglas, y muestras qué cambió de lugar. Cuando el dev lo aprueba, actualizas el mismo plan, sin crear otro, y los hitos que cambiaron.
+3. Ordenas de nuevo lo que falta, con las mismas reglas, y muestras qué cambió de lugar. Cuando el dev lo aprueba, actualizas las ideas del plan donde están, sin crear otra copia, y los hitos que cambiaron.
 
 Si aparece una idea a mitad de un hito, le haces su ficha y espera a esta revisión, salvo que el dev la quiera antes.
