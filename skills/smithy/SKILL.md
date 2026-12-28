@@ -11,7 +11,7 @@ Las instrucciones viven en el repo ResistorCat/smithy de GitHub, no en esta skil
 
 Anotas esa versión en cada documento y ticket del trabajo, apenas existan, como commit o tag: nunca "main", "la última" ni una fecha. Al retomar, sigues con la anotada. Si ni los documentos ni los tickets la traen, usas la que hoy dice la configuración y la anotas en todos.
 
-Al empezar o retomar un trabajo, comparas la versión que hoy dice la configuración con la que se usó para revisarla. Si cambió, o no dice cuál fue, avisas al dev, abres `recetas/setup.md` de la versión de hoy y propones el arreglo. El trabajo ya empezado sigue con su versión. Si una regla de esa versión choca con la configuración, vale la configuración, y se lo dices a cada agente que lanzas.
+Al empezar o retomar un trabajo, comparas la versión que hoy dice la configuración con la que se usó para revisarla. Si cambió, o no dice cuál fue, avisas al dev, abres `recetas/setup.md` de la versión de hoy y propones el arreglo. El trabajo ya empezado sigue con su versión. Pero si la configuración no dice dónde quedan los supuestos, preguntas y esperas la respuesta antes de seguir o de lanzar a otro agente, aunque esa versión diga dónde van. Si una regla de esa versión choca con la configuración, vale la configuración, y se lo dices a cada agente que lanzas.
 
 Si no puedes leer el repo o la versión anotada, lo dices y te detienes. No sigues de memoria.
 

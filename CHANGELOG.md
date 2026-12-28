@@ -32,7 +32,7 @@ Este cambio menor pide cambios en la configuración.
 - Setup: recomienda los estados que el gestor ya trae y no propone crear otros. Pregunta cada decisión y revisa el texto final antes de mostrarlo. Al actualizar una configuración, pregunta lo que falta antes de proponer el arreglo. Lo que solo hace falta para otro trabajo queda anotado como pendiente. Si aprobado no tiene un estado propio, vale solo lo que el dev apruebe en la conversación.
 - Estado bloqueado: si la configuración no tiene uno, el ticket queda donde está, con un comentario que dice qué falta.
 - PR: dice qué cambia, por qué, cómo probarlo y cómo se probó. Los supuestos y las causas descartadas de un bug ya no van en la PR. Las causas van con los supuestos.
-- Skill de entrada: al empezar o retomar un trabajo, compara versiones y propone actualizar la configuración. El agente anota con qué commit o tag partió cada trabajo. Si la configuración choca con esa versión, vale la configuración.
+- Skill de entrada: al empezar o retomar un trabajo, compara versiones y propone actualizar la configuración. El agente anota con qué commit o tag partió cada trabajo. Si la configuración choca con esa versión, vale la configuración. Si no dice dónde quedan los supuestos, el agente pregunta y espera la respuesta.
 - Planificación de proyecto: receta nueva. Va desde entender el proyecto hasta ordenar sus ideas en hitos. El dev pone las notas y aprueba el orden.
 - Ideas del plan: van donde diga la configuración, y smithy recomienda un solo documento. En el gestor de tickets se crean los hitos, y los tickets para implementar una idea van a su hito.
 - Interrogatorio: si la idea viene de un plan, el agente lee su ficha y la visión antes de preguntar.
