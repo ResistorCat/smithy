@@ -10,17 +10,18 @@ Primero miras lo que puedas averiguar solo: los repos, sus reglas, las herramien
 
 Si le pides aprobar algo que ya existe, como una lista o un archivo, se lo muestras resumido en el mismo mensaje. No le pides un sí a algo que no ha visto.
 
-El dev puede saltarse una pregunta: queda tu recomendación, marcada como "sin confirmar". Si salta varias de una vez, antes del texto final le muestras en un mensaje las recomendaciones que aún no vio. Lo obligatorio no se salta, porque solo el dev lo sabe: dónde se trabaja, dónde van los tickets y dónde vive el conocimiento.
+El dev puede saltarse una pregunta: queda tu recomendación, marcada como "sin confirmar". Si salta varias de una vez, antes del texto final le muestras en un mensaje las recomendaciones que aún no vio, con las listas resumidas. Lo obligatorio no se salta, porque solo el dev lo sabe: dónde se trabaja, dónde van los tickets y dónde vive el conocimiento.
 
 ## Qué define la configuración
 
 Cada título va en este orden. Debajo, el dev lo escribe como quiera.
 
-1. **Versión de smithy.** Si el proyecto usa siempre la última o una fija, y con qué versión se revisó esta configuración por última vez. *Recomendación:* la última. Una fija si un cambio inesperado saldría caro.
+1. **Versión de smithy.** Si el proyecto usa siempre la última o una fija, y con qué commit o tag se revisó esta configuración por última vez, nunca "main", "la última" ni una fecha. *Recomendación:* la última. Una fija si un cambio inesperado saldría caro.
 2. **Dónde se trabaja.** Cada repo u otro sitio del proyecto, para qué sirve, y qué archivos de reglas hay que leer en cada uno. *Obligatorio.* Si un sitio no tiene reglas escritas, lo dice.
 3. **Tickets.** Qué gestor de tickets se usa, en qué lugar de él van los de este proyecto, y con qué nombres marca cada estado: aprobado, en curso, en revisión, listo, terminado y bloqueado. Listo es que el revisor la aprobó y espera el QA del dev; terminado, que el dev hizo el merge. *Obligatorio.*
    - *Recomendación:* los estados que el gestor ya trae, sin proponer crear nuevos. En Linear: aprobado es Todo; en curso y en revisión, In Progress; listo, In Review; terminado, Done. En otro gestor, sus equivalentes. Bloqueado usa el estado del gestor si trae uno; si no, queda sin estado.
-   - Preguntas dónde quedan las rondas de revisión. En otro mensaje preguntas dónde quedan los supuestos del implementador. *Recomendación* en los dos: el ticket. Si el dev elige un lugar público, le avisas que cualquiera podrá verlos y que salen con su cuenta.
+   - Si varios quedan con el mismo estado, escribes en la configuración que un comentario en el ticket dice en cuál va, aprobado incluido.
+   - Preguntas dónde quedan las rondas de revisión. En otro mensaje preguntas dónde quedan los supuestos del implementador. *Recomendación* en los dos: el ticket. Si el lugar es público, aunque sea el recomendado, avisas antes de que quede que cualquiera podrá verlos y que salen con la cuenta del dev. Si es el ticket, avisas que también se verán las causas descartadas de un bug.
 4. **Conocimiento.** Dónde vive lo que no es código: el glosario, las decisiones (ADR), las specs, los borradores del interrogatorio, las preguntas clave que salen al revisar y las ideas del plan de un proyecto. *Obligatorio*, salvo el lugar de las ideas, que hace falta solo para planificar un proyecto. Si las ideas van como tickets, también en qué estado quedan, que nunca es el de aprobado. *Recomendación:* todo en un solo lugar, y las ideas del plan juntas en un solo documento.
 5. **Agentes.** Qué agente y qué modelo hace de orquestador, de implementador, de revisor y de revisión adversarial, y cómo se lanza cada uno. Antes de recomendar, averiguas qué agentes y modelos tiene disponibles el dev. Si no puedes verlos, se los pides. Recomiendas una combinación concreta con esos. *Recomendación:* el revisor con otro modelo que el implementador, y si se puede, de otro proveedor. Así no comparten los mismos puntos ciegos.
 6. **Límites.** Cuántas líneas puede cambiar una PR, qué archivos no se cuentan, y cuántas rondas de revisión hay antes de llevarle el problema al dev. *Recomendación:* 100 líneas, sin contar tests ni archivos generados, y 3 rondas.
@@ -41,7 +42,7 @@ Solo cambia la configuración el agente que habla con el dev. Un agente lanzado 
 
 Después de escribirla, la vuelves a leer en el lugar donde la leen las conversaciones nuevas. Si ahí no está el cambio, no está hecho: se lo dices al dev y le das el texto para que lo pegue.
 
-Cuando la skill de entrada te trae aquí porque la versión cambió, lees el changelog desde la versión con que se revisó la configuración y propones el arreglo, con el antes y el después. Si no hay nada que arreglar, propones anotar la versión nueva. Conservas lo que el dev ya eligió, como los estados y dónde quedan las rondas de revisión. Preguntas solo lo que falta. Si falta algo obligatorio, te detienes hasta tenerlo.
+Cuando la skill de entrada te trae aquí porque la versión cambió, comparas el changelog de la versión con que se revisó la configuración con el de hoy. Preguntas primero lo que falta, y solo eso. Después propones el arreglo, con el antes y el después. Si no hay nada que arreglar, propones anotar la versión nueva. Conservas lo que el dev ya eligió, como los estados y dónde quedan las rondas de revisión. Si falta algo obligatorio, te detienes hasta tenerlo.
 
 ## Qué entregas
 
