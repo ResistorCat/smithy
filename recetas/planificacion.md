@@ -92,7 +92,7 @@ Las ideas no son tickets para implementar. Cada una pasa por interrogatorio, spe
 
 Cuando el dev pregunta cómo va el proyecto, lo lees en ese momento, cruzando las ideas del plan con sus tickets: qué hitos están terminados y cuántas ideas lleva el actual. No llevas un registro aparte.
 
-Una idea está terminada cuando tiene tickets para implementar y todos están terminados. Está en curso si alguno no está terminado, y pendiente si no tiene ninguno. Un hito está terminado solo cuando lo están todas sus ideas.
+Una idea está terminada cuando se crearon todos los tickets para implementar de su corte aprobado y todos están terminados. Está en curso si tiene alguno y no está terminada, y pendiente si no tiene ninguno. Un hito está terminado solo cuando lo están todas sus ideas.
 
 Cuando se termina la última idea de un hito, le propones al dev revisar el plan:
 
