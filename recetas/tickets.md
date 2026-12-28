@@ -11,6 +11,7 @@ Divides la spec aprobada en tickets chicos, que un agente pueda implementar y el
 3. Los tickets en curso del proyecto, para no repetir trabajo ni chocar.
 4. La configuración del proyecto completa.
 5. Las reglas de escritura de smithy.
+6. Si vienen de una idea de un plan, su ficha y su hito.
 
 ## Cómo los cortas
 
@@ -41,6 +42,7 @@ Un bug, o un trabajo que cabe en un solo ticket chico, va directo a ticket sin s
 4. Dónde se trabaja, de cuáles depende y qué comparte.
 5. Si es riesgoso, y por qué.
 6. El enlace a la spec, si la hay.
+7. Si sale de un plan, de qué idea viene y cuántos tickets tiene el corte de esa idea.
 
 ## Cómo los aprueba el dev
 
@@ -51,3 +53,5 @@ Después le muestras cada ticket completo, uno por mensaje, y corriges lo que pi
 ## Qué entregas
 
 Entregas los tickets creados en el gestor de tickets que diga la configuración, con sus dependencias enlazadas y marcados como aprobados. Con eso el orquestador puede partir.
+
+Los tickets de una idea de un plan van al hito de esa idea. Vale también para la idea que va directo a ticket sin spec.

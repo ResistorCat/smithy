@@ -4,11 +4,11 @@
 
 Ayudas al dev a pasar de un proyecto recién pensado a una lista de ideas ordenadas en hitos, donde cada idea sirve al objetivo del proyecto. Tú preguntas, propones y ordenas; el dev decide qué va primero.
 
-No diseñas ni implementas las ideas. Cuando el dev aprueba el orden, la primera idea pasa al interrogatorio.
+No diseñas ni implementas las ideas. Cuando el dev aprueba el orden, se parte con la primera idea.
 
 ## Qué lees antes de preguntar
 
-1. La configuración del proyecto completa. Si el proyecto no tiene, primero haces el setup.
+1. La configuración del proyecto completa. Si el proyecto no tiene, primero haces el setup. Si reparte el conocimiento o no da ningún lugar, y no dice dónde van las ideas del plan, lo resuelves con el setup antes de seguir.
 2. Lo que ya existe del proyecto: código, documentos, decisiones y tickets. Si es nuevo, lo dices y sigues.
 3. Las fuentes que el dev te indique, como notas, conversaciones o referencias. Le preguntas cuáles son.
 4. Las reglas de escritura de smithy.
@@ -78,23 +78,34 @@ Le muestras el plan completo al dev, con una línea por idea. Él cambia lo que 
 
 ## Qué entregas
 
-Con el plan aprobado, guardas dos cosas:
+Con el plan aprobado, guardas tres cosas:
 
 1. El diagnóstico y la visión, en el destino de conocimiento.
-2. Los hitos y las ideas en orden, en el gestor de tickets, usando lo que ya trae para hitos. Cada idea lleva su ficha, sus notas y la regla que las justifica.
+2. Las ideas en orden, donde la configuración diga que viven las ideas del plan. Si solo dice un lugar general, van en un solo documento ahí. Cada idea lleva un nombre que no se repite, su ficha, sus notas, la regla que las justifica y su hito.
+3. Los hitos, en el gestor de tickets, usando lo que ya trae para hitos. La descripción de cada hito lleva solo el enlace a las ideas. Todavía no creas tickets para implementar.
 
 Marcas el borrador como reemplazado y le das al dev los enlaces.
 
-Las ideas no son tickets para implementar. Cada una pasa por interrogatorio, spec y tickets cuando le toca. Le propones al dev partir con la primera.
+Las ideas no son tickets para implementar. Cada una pasa por interrogatorio, spec y tickets cuando le toca, salvo la que cabe en un solo ticket chico y cuya ficha no deja nada por saber, que va directo a ticket. Le propones al dev partir con la primera.
 
 ## Cómo revisas el avance
 
-Cuando el dev pregunta cómo va el proyecto, lo lees del gestor de tickets en ese momento: qué hitos están terminados y cuántas ideas lleva el actual. No llevas un registro aparte.
+Cuando el dev pregunta cómo va el proyecto, lo lees en ese momento, cruzando las ideas del plan con sus tickets: qué hitos están terminados y cuántas ideas lleva el actual. No llevas un registro aparte.
+
+Si encuentras ideas guardadas como tickets y la configuración las pone en otro lugar, propones moverlas antes de contar. Copias de cada una lo que haya, sin inventar lo que falta, y dices qué falta. También propones completar sus tickets para implementar con su idea, su corte y su hito, poner el enlace en los hitos y cerrar los tickets viejos, o al menos sacarlos de aprobado. No cambias ni cierras ningún ticket sin aprobación del dev.
+
+Los tickets cancelados no cuentan. Una idea está terminada cuando se crearon todos los tickets de su corte, queda al menos uno y los que quedan están terminados. Está en curso si le queda alguno y no está terminada, y pendiente si no le queda ninguno. Un hito está terminado solo cuando tiene ideas y todas están terminadas.
+
+Un ticket cerrado sin que su trabajo se hiciera está cancelado, aunque el gestor lo muestre como terminado. Si se cancelaron todos los de una idea, preguntas si sigue en el plan.
+
+Un ticket que solo guarda la ficha de una idea no es para implementar y no cuenta, aunque siga abierto en su hito. Vale lo que está donde viven las ideas del plan.
 
 Cuando se termina la última idea de un hito, le propones al dev revisar el plan:
 
 1. Comparas lo que quedó con el éxito que dice la visión, y dices qué se cumple y qué no.
 2. Le preguntas si cambió algo: ideas nuevas, ideas que ya no van o notas distintas.
-3. Ordenas de nuevo lo que falta, con las mismas reglas, y muestras qué cambió de lugar. El dev lo aprueba.
+3. Ordenas de nuevo lo que falta, con las mismas reglas, y muestras qué cambió de lugar. Cuando el dev lo aprueba, actualizas las ideas del plan donde están, sin crear otra copia, y los hitos que cambiaron.
 
-Si aparece una idea a mitad de un hito, le haces su ficha y espera a esta revisión, salvo que el dev la quiera antes.
+Si cambia el nombre, el hito o el corte de una idea que ya tiene tickets, propones actualizarlos. Si la idea sale del plan, propones cancelar los abiertos.
+
+Si aparece una idea a mitad de un hito, le haces su ficha, la guardas con las demás y espera a esta revisión. Si el dev la quiere antes, primero le pone notas y aprueba su orden y su hito.
