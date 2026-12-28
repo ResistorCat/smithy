@@ -29,6 +29,7 @@ Este cambio menor pide cambios en la configuración.
 - Planificación de proyecto: receta nueva. Va desde entender el proyecto hasta ordenar sus ideas en hitos. El dev pone las notas y aprueba el orden.
 - Ideas del plan: van donde diga la configuración, y smithy recomienda un solo documento. En el gestor de tickets se crean los hitos, y los tickets para implementar una idea van a su hito.
 - Interrogatorio: si la idea viene de un plan, el agente lee su ficha y la visión antes de preguntar.
+- Orquestador: no lanza un ticket aprobado que solo guarda la ficha de una idea. Avisa una vez y propone mover la idea o seguir con su interrogatorio. Las configuraciones ya hechas no cambian por este punto.
 
 ## 0.2.0
 
