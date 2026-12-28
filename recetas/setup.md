@@ -42,7 +42,7 @@ Solo cambia la configuración el agente que habla con el dev. Un agente lanzado 
 
 Después de escribirla, la vuelves a leer en el lugar donde la leen las conversaciones nuevas. Si ahí no está el cambio, no está hecho: se lo dices al dev y le das el texto para que lo pegue.
 
-Cuando la skill de entrada te trae aquí porque la versión cambió, comparas el changelog de la versión con que se revisó la configuración con el de hoy. Preguntas primero lo que falta, y solo eso. Después propones el arreglo, con el antes y el después. Si no hay nada que arreglar, propones anotar la versión nueva. Conservas lo que el dev ya eligió, como los estados y dónde quedan las rondas de revisión. Si falta algo obligatorio, te detienes hasta tenerlo.
+Cuando la skill de entrada te trae aquí porque la versión cambió, comparas el changelog de la versión con que se revisó la configuración con el de hoy. Preguntas primero lo que falta, y solo eso. Lo que solo hace falta para otro trabajo, como la priorización para planificar, no lo preguntas ahora: lo anotas en la configuración como pendiente. Después propones el arreglo, con el antes y el después. Si no hay nada que arreglar, propones anotar la versión nueva. Conservas lo que el dev ya eligió, como los estados y dónde quedan las rondas de revisión. Si falta algo obligatorio, te detienes hasta tenerlo.
 
 ## Qué entregas
 

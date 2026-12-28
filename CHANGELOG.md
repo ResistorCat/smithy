@@ -29,7 +29,7 @@ Este cambio menor pide cambios en la configuración.
 
 **Qué cambia en smithy**
 
-- Setup: recomienda los estados que el gestor ya trae y no propone crear otros. Pregunta cada decisión y revisa el texto final antes de mostrarlo. Al actualizar una configuración, pregunta lo que falta antes de proponer el arreglo.
+- Setup: recomienda los estados que el gestor ya trae y no propone crear otros. Pregunta cada decisión y revisa el texto final antes de mostrarlo. Al actualizar una configuración, pregunta lo que falta antes de proponer el arreglo. Lo que solo hace falta para otro trabajo queda anotado como pendiente.
 - Estado bloqueado: si la configuración no tiene uno, el ticket queda donde está, con un comentario que dice qué falta.
 - PR: dice qué cambia, por qué, cómo probarlo y cómo se probó. Los supuestos y las causas descartadas de un bug ya no van en la PR.
 - Skill de entrada: al empezar o retomar un trabajo, compara versiones y propone actualizar la configuración. El agente anota con qué commit o tag partió cada trabajo. Si la configuración choca con esa versión, vale la configuración.
