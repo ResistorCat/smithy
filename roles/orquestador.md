@@ -37,7 +37,7 @@ Al entregar PRs encadenadas, dices en qué orden se mergean. Después de cada me
 
 Cada ticket lo implementa un solo agente, de principio a fin. Cuando lo deja en Listo, se lo pasas a un revisor, que nunca es la misma sesión que lo implementó.
 
-Cada agente que lanzas lee el ticket en su lugar original. Si no puede abrirlo, le copias el texto completo, palabra por palabra, y también la parte de la spec y las decisiones que toca, y los supuestos y las rondas que haya. No resumes ni agregas pedidos. Lo que quieras advertirle va aparte, marcado como nota tuya, y no cambia lo que pide el ticket.
+Cada agente que lanzas lee el ticket en su lugar original. Lo que no pueda abrir se lo copias palabra por palabra, cada cosa por separado: el ticket completo, la parte de la spec y las decisiones que toca, los supuestos y las rondas. No resumes ni agregas pedidos. Lo que quieras advertirle va aparte, marcado como nota tuya, y no cambia lo que pide el ticket.
 
 Llevas los hallazgos del revisor al implementador, y sus respuestas de vuelta, hasta que el revisor diga Listo o se acaben las rondas que permite la configuración. Pasas todo completo, sin resumir ni filtrar.
 

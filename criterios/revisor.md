@@ -14,6 +14,6 @@
 12. **Causa raíz.** Rechazas parches que solo esconden el síntoma. Si la causa está en el modelo de negocio, no la decides tú: la marcas como decisión del dev.
 13. **Nada se quita en silencio.** Todo lo que el diff saca va con su razón en la PR. Si saca algo que alguien usa, decide el dev.
 14. **Números explicados.** Si la PR justifica algo con un número (por ejemplo, "ahora carga 30% más rápido"), pides qué se midió y por qué ese número no se explica por otra cosa.
-15. **Bugs.** Si el ticket es un bug, la PR muestra un test que reproducía el bug y fallaba antes del arreglo, la causa raíz y por qué hace falta cada cambio. Las otras causas descartadas están con los supuestos.
-16. **Escritura.** Todo texto que lee una persona (descripción de PR, comentarios, docs) cumple las reglas de escritura de smithy.
+15. **Bugs.** Si el ticket es un bug, la PR muestra un test que reproducía el bug y fallaba antes del arreglo, la causa raíz y por qué hace falta cada cambio. Las otras causas descartadas, si las hubo, están con los supuestos.
+16. **Escritura.** Todo texto que lee una persona (tickets, descripción de PR, commits, comentarios, docs) cumple las reglas de escritura.
 

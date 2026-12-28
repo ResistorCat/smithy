@@ -15,7 +15,7 @@ La configuración del proyecto dice qué agente y qué modelo hacen de implement
 3. Las reglas de escritura de smithy.
 4. La configuración del proyecto completa.
 5. Del destino de conocimiento, lo que toca el ticket: los términos del glosario, las decisiones ya tomadas y la spec de la que sale.
-6. Si retomas un ticket ya empezado, la PR. También la revisión que dejó el revisor y los supuestos, donde diga la configuración.
+6. Si retomas un ticket ya empezado, la PR. También la revisión que dejó el revisor y los supuestos, donde diga la configuración. Si la PR trae supuestos o causas descartadas y la configuración pide otro lugar, los mueves ahí.
 
 ## Cómo trabajas
 

@@ -17,7 +17,7 @@ Este cambio menor pide cambios en la configuración.
 **Qué cambiar en la configuración**
 
 - Título 1, Versión de smithy: si la versión con que se revisó es "main", "la última" o una fecha, cámbiala por un commit o un tag. Si dice que se anota la versión de cada trabajo, o que un trabajo sigue con ella hasta terminar, quita esa parte.
-- Título 3, Tickets: si tu configuración no tiene un estado propio para aprobado, agrega que vale solo lo que apruebes en la conversación y que un comentario no aprueba. Si otros estados coinciden, agrega que un comentario en el ticket dice en cuál va.
+- Título 3, Tickets: si tu configuración no tiene un estado propio para aprobado, agrega que vale solo lo que apruebes en la conversación y que un comentario no aprueba. Si otros estados coinciden, agrega que un comentario en el ticket dice en cuál va, y que vale solo el tuyo o el de tus agentes.
 - Título 3, Tickets: agrega dónde quedan los supuestos del implementador y escribe que ahí van también las causas descartadas de un bug. Smithy recomienda el ticket. Si es un lugar público, también si es el ticket, cualquiera podrá verlos y salen con tu cuenta. Los estados y el lugar de las rondas de revisión que ya elegiste no cambian.
 - Título 4, Conocimiento: ahora dice también dónde viven las ideas del plan de un proyecto. No cambies nada si tu configuración manda todo el conocimiento a un solo lugar: las ideas van ahí, en un solo documento. Si reparte el conocimiento en varios lugares o carpetas, agrega en cuál van las ideas. Si van como tickets, di en qué estado quedan, que nunca es el de aprobado. Hace falta solo para planificar un proyecto.
 - Título 12, Priorización: es nuevo. Dice con qué escala se ponen las notas de impacto y esfuerzo, qué significa cada nivel y cómo se desempata. Hace falta solo para planificar un proyecto.
@@ -29,7 +29,7 @@ Este cambio menor pide cambios en la configuración.
 
 **Qué cambia en smithy**
 
-- Setup: recomienda los estados que el gestor ya trae y no propone crear otros. Pregunta cada decisión y revisa el texto final antes de mostrarlo. Al actualizar una configuración, pregunta lo que falta antes de proponer el arreglo. Lo que solo hace falta para otro trabajo queda anotado como pendiente. Si no sabe dónde quedan los supuestos, espera la respuesta, también en un trabajo a medias. Si aprobado no tiene un estado propio, vale solo lo que el dev apruebe en la conversación.
+- Setup: recomienda los estados que el gestor ya trae y no propone crear otros. Pregunta cada decisión y revisa el texto final antes de mostrarlo. Al actualizar una configuración, pregunta lo que falta antes de proponer el arreglo. Lo que solo hace falta para planificar queda anotado como pendiente. Si no sabe dónde quedan los supuestos, espera la respuesta, también en un trabajo a medias. Si aprobado no tiene un estado propio, vale solo lo que el dev apruebe en la conversación.
 - Estado bloqueado: si la configuración no tiene uno, el ticket queda donde está, con un comentario que dice qué falta.
 - PR: dice qué cambia, por qué, cómo probarlo y cómo se probó. Los supuestos y las causas descartadas de un bug ya no van en la PR. Las causas van con los supuestos.
 - Skill de entrada: al empezar o retomar un trabajo, avisa solo si el changelog pide cambiar algo en tu configuración. Un trabajo a medias usa la versión que dice hoy la configuración. Si smithy y la configuración chocan, vale la configuración.
