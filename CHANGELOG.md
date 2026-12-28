@@ -23,7 +23,7 @@ Este cambio menor pide cambios en la configuración.
 
 - Reinstala la skill de entrada. La copia instalada no reconoce la planificación de proyectos.
 - Si un plan ya guardó sus ideas como tickets y la configuración las ubica en otro lugar, el agente propone moverlas al actualizar la configuración. Copia la ficha, las notas, la regla, el orden y el hito que encuentre, no inventa lo que falta y dice qué falta. No cierra ni borra ningún ticket sin tu aprobación.
-- En ese plan, los hitos que ya existen reciben el enlace a las ideas. Si dejas abiertos los tickets viejos, vale la copia del lugar nuevo. Esos tickets no cuentan como tickets para implementar.
+- En ese plan, los hitos que ya existen reciben el enlace a las ideas.
 
 **Qué cambia en smithy**
 
