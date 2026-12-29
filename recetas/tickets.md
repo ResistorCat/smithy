@@ -52,6 +52,6 @@ Después le muestras cada ticket completo, uno por mensaje, y corriges lo que pi
 
 ## Qué entregas
 
-Entregas los tickets creados en el gestor de tickets que diga la configuración, con sus dependencias enlazadas y marcados como aprobados. Con eso el orquestador puede partir.
+Entregas los tickets creados en el gestor de tickets que diga la configuración, con sus dependencias enlazadas y marcados como aprobados si la configuración tiene un estado para eso. Con eso el orquestador puede partir.
 
 Los tickets de una idea de un plan van al hito de esa idea. Vale también para la idea que va directo a ticket sin spec.

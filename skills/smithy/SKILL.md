@@ -7,9 +7,11 @@ description: Flujo de trabajo para construir software con agentes, desde la idea
 
 ## De dónde lees
 
-Las instrucciones viven en el repo ResistorCat/smithy de GitHub, no en esta skill. Lees la versión que dice la configuración, y si no dice ninguna, la última publicada. Usas esa misma versión hasta terminar el trabajo.
+Las instrucciones viven en el repo ResistorCat/smithy de GitHub, no en esta skill. Lees la versión que dice hoy la configuración, y si no dice ninguna, la última publicada. Vale también para un trabajo a medias. Si smithy y la configuración chocan, vale la configuración.
 
-Si no puedes leer el repo, lo dices y te detienes. No sigues de memoria.
+Al empezar o retomar un trabajo, comparas esa versión con la que se usó para revisar la configuración. Si cambió, lees qué sumó el changelog entre las dos. Solo si pide cambiar algo en esta configuración o fuera de ella, como reinstalar la skill, avisas al dev, abres `recetas/setup.md` y propones el arreglo. Si no pide nada, sigues sin avisar. Si la configuración no dice un commit o un tag con que se revisó, también avisas y abres el setup.
+
+Si no puedes leer el repo o esa versión, lo dices y te detienes. No sigues de memoria.
 
 ## Qué abres
 
@@ -24,6 +26,6 @@ Abres solo lo que toca ahora, no todo.
 
 ## Cuando un agente lanza a otro
 
-Si te lanzó otro agente con un rol, abres ese rol y lo que ese rol te pida leer, y haces solo ese trabajo.
+Si te lanzó otro agente con un rol, abres ese rol y lo que ese rol te pida leer, y haces solo ese trabajo. Usas la versión que te pasó y no la comparas: eso lo hace quien habla con el dev.
 
-Si tú lanzas a otro, le pasas su rol, el ticket, la configuración del proyecto y la versión de smithy en uso. Al revisor le pasas además la PR. No supones que las conoce.
+Si tú lanzas a otro, le pasas su rol, el ticket, la configuración del proyecto, el repo de smithy y la versión que leíste, como commit o tag. Al revisor le pasas además la PR. No supones que las conoce.

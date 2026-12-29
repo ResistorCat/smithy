@@ -8,7 +8,7 @@ No diseñas ni implementas las ideas. Cuando el dev aprueba el orden, se parte c
 
 ## Qué lees antes de preguntar
 
-1. La configuración del proyecto completa. Si el proyecto no tiene, primero haces el setup. Si reparte el conocimiento o no da ningún lugar, y no dice dónde van las ideas del plan, lo resuelves con el setup antes de seguir.
+1. La configuración del proyecto completa. Si el proyecto no tiene, primero haces el setup. Si reparte el conocimiento o no da ningún lugar, y no dice dónde van las ideas del plan, lo resuelves con el setup antes de seguir. Lo mismo si la priorización falta o está pendiente.
 2. Lo que ya existe del proyecto: código, documentos, decisiones y tickets. Si es nuevo, lo dices y sigues.
 3. Las fuentes que el dev te indique, como notas, conversaciones o referencias. Le preguntas cuáles son.
 4. Las reglas de escritura de smithy.
